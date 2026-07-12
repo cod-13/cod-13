@@ -1,7 +1,6 @@
-
 <!--
   ────────────────────────────────────────────────
-  GITHUB PROFILE README
+  GITHUB PROFILE README — Pratik Landge
   Replace every YOUR_USERNAME with your GitHub handle.
   Repo name must be exactly the same as your username.
   ────────────────────────────────────────────────
@@ -9,13 +8,13 @@
 
 <!-- ANIMATED HEADER BANNER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hey%2C%20I'm%20YOUR_NAME&fontColor=ffffff&fontSize=45&fontAlignY=35&desc=Developer%20%7C%20Builder%20%7C%20Lifelong%20Learner&descAlignY=55&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hey%2C%20I'm%20Pratik&fontColor=ffffff&fontSize=45&fontAlignY=35&desc=AI%20Engineer%20%7C%20Reinforcement%20Learning%20%7C%20Autonomous%20Agents&descAlignY=55&descSize=15" width="100%" />
 </p>
 
 <!-- TYPING ANIMATION -->
 <p align="center">
   <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=38BDAE&center=true&vCenter=true&width=500&lines=Full-Stack+Developer;Open+Source+Enthusiast;Always+shipping+something" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=38BDAE&center=true&vCenter=true&width=520&lines=AI+Engineer+based+in+Mumbai;Reinforcement+Learning+%26+Simulation+AI;Building+Autonomous+Agents;Exploring+World+Models" alt="Typing SVG" />
   </a>
 </p>
 
@@ -23,25 +22,46 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=38BDAE&style=flat-square" alt="views" />
   <img src="https://img.shields.io/github/followers/YOUR_USERNAME?label=Followers&style=flat-square&color=38BDAE" alt="followers" />
-  <img src="https://img.shields.io/badge/Focus-Building%20Cool%20Stuff-38BDAE?style=flat-square" alt="focus" />
+  <img src="https://img.shields.io/badge/Focus-Reinforcement%20Learning-38BDAE?style=flat-square" alt="focus" />
+  <img src="https://img.shields.io/badge/Based%20in-Mumbai,%20India-38BDAE?style=flat-square" alt="location" />
 </p>
 
 <br/>
 
 <!-- ABOUT ME -->
-## <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="30" /> About Me
+## 🧠 About Me
 
 ```yaml
-name: YOUR_NAME
-located_in: Your City, Country
-current_job: What you do
-education: Your degree / self-taught
+name: Pratik Landge
+located_in: Mumbai, India
+current_job: AI Engineer
+
 fields_of_interest:
-  - Web Development
-  - Open Source
-  - AI / ML
-currently_learning: [ "Rust", "System Design" ]
-hobbies: [ "Chess", "Music", "Gaming" ]
+  - Artificial Intelligence
+  - Reinforcement Learning
+  - Simulation AI
+  - Autonomous Agents
+  - Deep Learning
+  - Multi-Agent Systems
+  - World Models
+  - AI Research
+  - Generative AI
+  - Computer Vision
+
+currently_learning:
+  - Reinforcement Learning
+  - Unity
+  - ML-Agents
+  - Deep Learning
+  - PyTorch
+  - System Design
+
+hobbies:
+  - Building AI Projects
+  - Watching AI Simulations
+  - Football
+  - Gaming
+  - Learning Emerging Technologies
 ```
 
 <br/>
@@ -50,9 +70,18 @@ hobbies: [ "Chess", "Music", "Gaming" ]
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,python,react,nextjs,nodejs,express,tailwind&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,sklearn,unity,cs&theme=dark" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,docker,git,github,linux,vscode,figma&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=fastapi,docker,git,github,linux,vscode,mongodb,postgres&theme=dark" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/ML--Agents-000000?style=flat-square&logo=unity&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gymnasium-0081A5?style=flat-square" />
+  <img src="https://img.shields.io/badge/Stable--Baselines3-EE4C2C?style=flat-square" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
 </p>
 
 <br/>
@@ -84,7 +113,7 @@ hobbies: [ "Chess", "Music", "Gaming" ]
 
 <br/>
 
-<!-- COLLAPSIBLE SECTION -->
+<!-- FEATURED PROJECTS -->
 <details>
   <summary><b>📌 Featured Projects</b> (click to expand)</summary>
   <br/>
@@ -107,7 +136,7 @@ hobbies: [ "Chess", "Music", "Gaming" ]
   <a href="https://linkedin.com/in/YOUR_HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://x.com/YOUR_HANDLE"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
   <a href="mailto:YOUR@EMAIL.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://YOUR-PORTFOLIO.com"><img src="https://img.shields.io/badge/Portfolio-38BDAE?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://huggingface.co/YOUR_HANDLE"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" /></a>
 </p>
 
 <br/>
