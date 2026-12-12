@@ -1,7 +1,8 @@
 <!--
   ──────────────────────────────────────────────
   GITHUB PROFILE README — Pratik Landge
-  Target roles: AI Kernel Engineer · AI Inference Engineer
+  Primary role: AI Kernel Engineer
+  Supporting: AI Inference / LLM Optimization
   All handles filled in.
   ──────────────────────────────────────────────
 -->
@@ -11,22 +12,23 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:38BDAE&height=220&section=header&text=Pratik%20Landge&fontColor=ffffff&fontSize=52&fontAlignY=32&desc=GPU%20Kernels%20%C2%B7%20LLM%20Inference%20%C2%B7%20Performance%20Optimization&descAlignY=54&descSize=17" width="100%" />
 </p>
 
-<!-- TARGET ROLES — first thing recruiters see -->
+<!-- PRIMARY ROLE — AI Kernel Engineer -->
 <p align="center">
   <img src="https://img.shields.io/badge/AI%20Kernel%20Engineer-38BDAE?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI%20Inference%20Engineer-FFD21E?style=for-the-badge" />
 </p>
 
 <p align="center">
-  <sub><i>Open to <b>AI Kernel Engineer</b> and <b>AI Inference Engineer</b> roles</i></sub>
+  <sub><i>…specializing in GPU kernels &amp; LLM inference optimization</i></sub>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=38BDAE&center=true&vCenter=true&width=620&lines=AI+Kernel+Engineer;AI+Inference+Engineer;Writing+custom+CUDA+%26+Triton+kernels;Optimizing+LLM+inference+for+low+latency;Quantization+%C2%B7+INT8+%C2%B7+FP8+%C2%B7+AWQ+%C2%B7+GPTQ;Profiling+GPUs+with+Nsight+%E2%80%94+squeezing+every+FLOP" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1200&color=38BDAE&center=true&vCenter=true&width=620&lines=AI+Kernel+Engineer;Writing+custom+CUDA+%26+Triton+kernels;Optimizing+LLM+inference+for+low+latency;Profiling+GPUs+with+Nsight+%E2%80%94+squeezing+every+FLOP" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/CUDA%20%C2%B7%20Triton%20%C2%B7%20TensorRT--LLM-38BDAE?style=flat-square" />
+  <img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white" />
+  <img src="https://img.shields.io/badge/Triton-38BDAE?style=flat-square" />
+  <img src="https://img.shields.io/badge/TensorRT--LLM-76B900?style=flat-square&logo=nvidia&logoColor=white" />
   <img src="https://img.shields.io/badge/Mumbai,%20India-38BDAE?style=flat-square&logo=googlemaps&logoColor=white" />
   <img src="https://komarev.com/ghpvc/?username=cod-13&label=Views&color=38BDAE&style=flat-square" />
 </p>
@@ -35,15 +37,15 @@
 
 ## ⚡ About Me
 
-> **Target roles: AI Kernel Engineer & AI Inference Engineer** — I write the kernels *and* run the inference. Custom GPU kernels in CUDA/Triton, optimized LLM serving, and quantized models that run at production speed on real hardware.
+> **AI Kernel Engineer** — I write the kernels that make models *fast*. Custom GPU kernels in CUDA/Triton/CUTLASS, profiled with Nsight, shipped into optimized LLM inference pipelines.
 
-**🔧 As an AI Kernel Engineer**
+**🔧 What I do**
 - 🚀 I write & optimize **GPU kernels in CUDA, Triton & CUTLASS** — fused attention, matmul, RMSNorm, RoPE, sampling, and custom ops for Transformers.
 - 📉 I profile with **Nsight Systems / Nsight Compute**, hunt bottlenecks, fuse kernels, cut memory bandwidth, and squeeze throughput out of every GPU.
-- 🔩 I tune **cuBLAS / cuDNN / CUTLASS** builds, tune occupancy & register pressure, and chase peak TFLOPS on consumer and datacenter GPUs.
+- 🔩 I tune **cuBLAS / cuDNN / CUTLASS** builds, occupancy & register pressure, chasing peak TFLOPS on consumer and datacenter GPUs.
 
-**⚡ As an AI Inference Engineer**
-- 🔍 I build **high-performance inference systems** with **TensorRT-LLM, vLLM, FlashAttention & PagedAttention** — for long-context, multilingual, low-latency serving.
+**⚡ How I ship it**
+- 🔍 I build **high-performance inference systems** with **TensorRT-LLM, vLLM, FlashAttention & PagedAttention** — long-context, multilingual, low-latency serving.
 - 📦 I quantize with **INT8 / FP8 / AWQ / GPTQ / GGUF** — shipping 8B models that run locally with minimal latency loss.
 - 🌐 I fine-tune **Mistral, Llama, mT5, GPT-2, DeepSeek** for **Marathi, Hindi & English** — then serve them fast: batching, KV-cache optimization, and autoscaling.
 
@@ -220,7 +222,7 @@
 </p>
 
 <p align="center">
-  <sub>Open to <b>AI Kernel Engineer</b> &amp; <b>AI Inference Engineer</b> roles — kernel optimization, low-latency serving &amp; production inference systems.</sub>
+  <sub>Open to <b>AI Kernel Engineer</b> roles — GPU kernel development, performance optimization &amp; production inference systems.</sub>
 </p>
 
 <p align="center">
