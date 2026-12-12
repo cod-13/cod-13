@@ -61,7 +61,7 @@
 ## 🤝 Connect
 
 <p align="center">
-  <a href="mailto:PratikL0013i@gmail.com"><img src="https://img.shields.io/badge/PratikL0013i@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:PratikL0013@gmail.com"><img src="https://img.shields.io/badge/PratikL0013@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://linkedin.com/in/pratik-landge"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://huggingface.co/pratik"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" /></a>
   <a href="https://x.com/pratik"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
